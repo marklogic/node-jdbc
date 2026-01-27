@@ -6,7 +6,7 @@
   "dependencies": {
     "async": "3.2.4",
     "java": "^0.15.0",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "uuid": "9.0.0",
     "winston": "3.8.2"
   },
