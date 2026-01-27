@@ -4,7 +4,7 @@
   "description": "Node Module JDBC wrapper",
   "main": "index.js",
   "dependencies": {
-    "async": "3.2.4",
+    "async": "3.2.6",
     "java": "^0.15.0",
     "lodash": "4.17.21",
     "uuid": "9.0.0",
